@@ -25,7 +25,7 @@ class PlayerViewControllerTHEOlive: PlayerViewController {
         self.theoLiveListeners["intent_to_fallback"] = self.theoplayer.theoLive?.addEventListener(type: THEOliveEventTypes.INTENT_TO_FALLBACK, listener: { [weak self] event in self?.onIntentToFallback(event: event) })
         
         // Configure the player's source to initialize the playback
-        let theoLiveSource = SourceDescription(source: TheoLiveSource(src: "3aa5qylwwk7gijsobayq09yee"))
+        let theoLiveSource = SourceDescription(source: TheoLiveSource(src: "demo"))
         self.theoplayer.source = theoLiveSource
     }
     
